@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ajeng Masudah — Portfolio</title>
+  <meta name="description" content="Portfolio Ajeng Masudah: Python & Web projects." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- TOPBAR -->
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="Kembali ke atas">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span>Ajeng Masudah</span>
+    </a>
+
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#projects">Proyek</a>
+      <a href="#about">Tentang</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Ganti tema">
+        <span id="themeIcon" aria-hidden="true">🌙</span>
+      </button>
+
+      <button class="icon-btn burger" id="burgerBtn" type="button" aria-label="Buka menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="#projects">Proyek</a>
+    <a href="#about">Tentang</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Kontak</a>
+  </div>
+
+  <main>
+    <!-- BANNER BESAR (mirip contoh) -->
+    <section class="banner">
+      <div class="container banner-inner">
+        <h1 class="banner-title">Ajeng Masudah — Portfolio</h1>
+        <p class="banner-subtitle">Kumpulan proyek Python & Web yang aku bangun secara mandiri.</p>
+
+        <div class="banner-cta">
+          <a class="btn primary" href="#projects">Lihat Proyek</a>
+          <a class="btn" href="#contact">Hubungi Aku</a>
+        </div>
+      </div>
+    </section>
+
+<!-- PROJECTS (CARD + FOTO) -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-head">
+      <h2>Proyek</h2>
+      <p>Klik card untuk membuka halaman GitHub project.</p>
+    </div>
+
+    <div class="projects-cards">
+      <!-- MathQuest -->
+      <a class="card project-card" href="https://github.com/azenggggg/mathquest" target="_blank">
+        <img src="assets/math.png" alt="MathQuest project">
+        <h3>MathQuest</h3>
+        <p>Game edukasi matematika berbasis <b>Python & Pygame</b>.</p>
+      </a>
+
+      <!-- Word Defender -->
+      <a class="card project-card" href="https://github.com/azenggggg/word-defender" target="_blank">
+        <img src="assets/word.png" alt="Word Defender project">
+        <h3>Word Defender</h3>
+        <p>Typing game visual menggunakan <b>Python (Pygame)</b>.</p>
+      </a>
+
+      <!-- Portofolio -->
+      <a class="card project-card" href="https://github.com/azenggggg/portofolioajeng" target="_blank">
+        <img src="assets/port.png" alt="Portofolio Ajeng project">
+        <h3>Portofolio Ajeng</h3>
+        <p>Website portofolio berbasis <b>HTML, CSS, dan JavaScript</b>.</p>
+      </a>
+
+      <!-- Quiz Battle -->
+      <a class="card project-card" href="https://github.com/azenggggg/quiz-battle" target="_blank">
+        <img src="assets/quiz.png" alt="Quiz Battle project">
+        <h3>Quiz Battle</h3>
+        <p>Game kuis web interaktif dengan <b>timer, skor, streak, dan level</b>.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <h2>Tentang Aku</h2>
+          <p>Aku suka bikin proyek yang jelas alurnya dan enak didemokan.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card">
+            <h3>Highlight</h3>
+            <p>Portofolio ini fokus pada project yang siap dipresentasikan + struktur yang rapi.</p>
+          </div>
+
+          <div class="card">
+            <h3>Workflow</h3>
+            <ol class="steps">
+              <li>Analisa requirement</li>
+              <li>Build step-by-step</li>
+              <li>Refactor & rapihin</li>
+              <li>Polish UI & siap demo</li>
+            </ol>
+          </div>
+
+          <div class="card">
+            <h3>Kontak Cepat</h3>
+            <p><a href="mailto:ajengmasudah@gmail.com">ajengmasudah@gmail.com</a></p>
+            <p class="muted">GitHub: <a href="https://github.com/azenggggg" target="_blank" rel="noreferrer">azenggggg</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <h2>Skills</h2>
+          <p>Teknologi yang aku gunakan di proyek-proyek berikut.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card">
+            <h3>Python</h3>
+            <div class="tags">
+              <span class="tag">Pygame</span>
+              <span class="tag">Game loop</span>
+              <span class="tag">Input handling</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Web</h3>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Presentasi</h3>
+            <div class="tags">
+              <span class="tag">Storytelling</span>
+              <span class="tag">Demo</span>
+              <span class="tag">Q&A</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>Kontak</h2>
+          <p>Untuk kolaborasi atau pertanyaan seputar proyek:</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card">
+            <h3>Email</h3>
+            <p><a href="mailto:ajengmasudah@gmail.com">ajengmasudah@gmail.com</a></p>
+            <p class="muted">Boleh kirim detail kebutuhan/konteks ya.</p>
+          </div>
+          <div class="card">
+            <h3>GitHub</h3>
+            <p><a href="https://github.com/azenggggg" target="_blank" rel="noreferrer">github.com/azenggggg</a></p>
+            <p class="muted">Repo & source code lengkap.</p>
+          </div>
+          <div class="card">
+            <h3>Catatan Simulasi</h3>
+            <p class="muted">Problem → tujuan → fitur → teknologi → demo → tantangan → improvement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ajeng Masudah</p>
+      <a href="#top" class="to-top" aria-label="Kembali ke atas">↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
